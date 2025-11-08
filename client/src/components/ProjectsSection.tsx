@@ -21,7 +21,7 @@ export default function ProjectsSection({ projects }: ProjectsSectionProps) {
             Projects
           </h2>
           <p className="text-muted-foreground max-w-2xl">
-            A selection of web development projects showcasing my skills in modern frameworks and design.
+            Recent work and experiments.
           </p>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">

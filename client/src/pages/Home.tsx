@@ -15,40 +15,40 @@ import weatherImg from "@assets/generated_images/Overlapping_circles_gradient_11
 export default function Home() {
   const projects = [
     {
-      title: "Data Visualization Dashboard",
-      description: "Interactive dashboard displaying data trends and statistics with dynamic charts. Built using HTML, CSS for styling, and Python for data processing.",
+      title: "Data Dashboard",
+      description: "Interactive charts and data visualization.",
       image: dashboardImg,
-      tags: ["HTML", "CSS", "Python", "Flask"],
+      tags: ["HTML", "CSS", "Python"],
     },
     {
-      title: "Personal Website",
-      description: "Responsive personal website with clean design and smooth animations. Hand-coded with HTML and CSS, focusing on semantic markup and accessibility.",
+      title: "Portfolio Site",
+      description: "Clean responsive design.",
       image: ecommerceImg,
-      tags: ["HTML", "CSS", "Responsive Design"],
+      tags: ["HTML", "CSS"],
     },
     {
-      title: "Form Validation System",
-      description: "Interactive form with custom validation and user feedback. Built with HTML forms, CSS styling, and Python backend for processing submissions.",
+      title: "Form Builder",
+      description: "Custom validation system.",
       image: chatImg,
-      tags: ["HTML", "CSS", "Python", "Form Handling"],
+      tags: ["HTML", "CSS", "Python"],
     },
     {
-      title: "Task List Application",
-      description: "Simple task management interface for organizing daily activities. Features local storage and clean UI built with HTML, CSS, and vanilla JavaScript.",
+      title: "Task Manager",
+      description: "Simple organization tool.",
       image: taskImg,
-      tags: ["HTML", "CSS", "JavaScript", "Local Storage"],
+      tags: ["HTML", "CSS", "JavaScript"],
     },
     {
-      title: "Python Web Scraper",
-      description: "Web scraping tool that collects and displays data from websites. Utilizes Python libraries with a clean HTML/CSS frontend interface.",
+      title: "Web Scraper",
+      description: "Data collection tool.",
       image: devToolImg,
-      tags: ["Python", "HTML", "CSS", "BeautifulSoup"],
+      tags: ["Python", "HTML", "CSS"],
     },
     {
-      title: "Weather Information Page",
-      description: "Weather display page that fetches and shows forecast data. Built with HTML/CSS frontend and Python backend for API integration.",
+      title: "Weather App",
+      description: "Forecast display interface.",
       image: weatherImg,
-      tags: ["HTML", "CSS", "Python", "APIs"],
+      tags: ["HTML", "CSS", "Python"],
     },
   ];
 

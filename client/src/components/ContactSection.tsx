@@ -38,8 +38,7 @@ export default function ContactSection() {
             Let's Connect
           </h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            I'm always interested in hearing about new opportunities, collaborations, or just 
-            chatting about web development.
+            Open to opportunities and collaboration.
           </p>
         </div>
 

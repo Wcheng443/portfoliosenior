@@ -18,7 +18,7 @@ export default function HeroSection() {
           Web Development Student · High School Senior
         </p>
         <p className="text-base md:text-lg text-foreground/80 max-w-2xl mx-auto leading-relaxed">
-          Crafting web experiences with HTML, CSS, and Python in pursuit of elegant simplicity.
+          Building the web, one line at a time.
         </p>
       </div>
 

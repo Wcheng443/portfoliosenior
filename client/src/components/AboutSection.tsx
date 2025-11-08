@@ -28,18 +28,13 @@ export default function AboutSection({ skills }: AboutSectionProps) {
             </h2>
             <div className="space-y-4 text-foreground/80 leading-relaxed">
               <p data-testid="text-about-bio-1">
-                I'm a high school senior with a passion for creating beautiful, functional web experiences. 
-                Currently enrolled in a web development class, I've been exploring modern frameworks and 
-                building projects that solve real-world problems.
+                High school senior studying web development.
               </p>
               <p data-testid="text-about-bio-2">
-                My journey in web development started with curiosity about how websites work, and has 
-                evolved into a deep appreciation for clean code, intuitive design, and the endless 
-                possibilities of the modern web.
+                Focused on building clean, functional websites with attention to detail.
               </p>
               <p data-testid="text-about-bio-3">
-                I'm always learning new technologies and looking for opportunities to collaborate on 
-                exciting projects.
+                Always learning, always improving.
               </p>
             </div>
           </div>
