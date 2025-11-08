@@ -5,12 +5,12 @@ import AboutSection from "@/components/AboutSection";
 import ContactSection from "@/components/ContactSection";
 import Footer from "@/components/Footer";
 
-import dashboardImg from "@assets/generated_images/Dashboard_app_mockup_de309cfe.png";
-import ecommerceImg from "@assets/generated_images/E-commerce_site_mockup_eb8f4735.png";
-import chatImg from "@assets/generated_images/Chat_app_mockup_7c010d06.png";
-import taskImg from "@assets/generated_images/Task_manager_mockup_cb8c6763.png";
-import devToolImg from "@assets/generated_images/Developer_tool_mockup_eeeae35b.png";
-import weatherImg from "@assets/generated_images/Weather_app_mockup_1cffa115.png";
+import dashboardImg from "@assets/generated_images/Abstract_geometric_pattern_20c81707.png";
+import ecommerceImg from "@assets/generated_images/Gradient_mesh_design_c5f9272c.png";
+import chatImg from "@assets/generated_images/Floating_geometric_shapes_6075ef88.png";
+import taskImg from "@assets/generated_images/Abstract_wave_pattern_2db8274c.png";
+import devToolImg from "@assets/generated_images/Grid_with_glowing_nodes_e22b4efd.png";
+import weatherImg from "@assets/generated_images/Overlapping_circles_gradient_11a76527.png";
 
 export default function Home() {
   const projects = [
