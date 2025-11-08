@@ -14,9 +14,10 @@ interface ProjectCardProps {
 export default function ProjectCard({ title, description, image, tags, link, index }: ProjectCardProps) {
   return (
     <Card 
-      className="overflow-hidden hover-elevate active-elevate-2 transition-all duration-300 group"
+      className="overflow-hidden hover-elevate active-elevate-2 transition-all duration-300 group animate-fade-in-up hover:scale-[1.02]"
       style={{ 
-        animationDelay: `${index * 100}ms`,
+        animationDelay: `${index * 150}ms`,
+        opacity: 0
       }}
       data-testid={`card-project-${index}`}
     >
@@ -24,7 +25,7 @@ export default function ProjectCard({ title, description, image, tags, link, ind
         <img 
           src={image} 
           alt={title}
-          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+          className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out"
         />
       </div>
       <div className="p-6 space-y-4">

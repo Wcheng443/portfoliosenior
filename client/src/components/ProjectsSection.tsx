@@ -16,7 +16,7 @@ export default function ProjectsSection({ projects }: ProjectsSectionProps) {
   return (
     <section id="projects" className="py-24 px-6">
       <div className="max-w-6xl mx-auto">
-        <div className="mb-12 space-y-3">
+        <div className="mb-12 space-y-3 animate-slide-in-left" style={{ opacity: 0 }}>
           <h2 className="text-4xl font-serif font-bold" data-testid="text-projects-heading">
             Projects
           </h2>

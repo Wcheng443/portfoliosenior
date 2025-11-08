@@ -33,7 +33,7 @@ export default function ContactSection() {
   return (
     <section id="contact" className="py-24 px-6">
       <div className="max-w-4xl mx-auto text-center space-y-12">
-        <div className="space-y-4">
+        <div className="space-y-4 animate-fade-in-up" style={{ opacity: 0 }}>
           <h2 className="text-4xl font-serif font-bold" data-testid="text-contact-heading">
             Contact
           </h2>
@@ -42,7 +42,7 @@ export default function ContactSection() {
           </p>
         </div>
 
-        <div className="flex flex-wrap justify-center gap-4">
+        <div className="flex flex-wrap justify-center gap-4 animate-fade-in-up" style={{ opacity: 0, animationDelay: '0.3s' }}>
           {contactLinks.map((link) => (
             <Button
               key={link.testId}
