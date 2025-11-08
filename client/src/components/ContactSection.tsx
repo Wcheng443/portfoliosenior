@@ -35,10 +35,10 @@ export default function ContactSection() {
       <div className="max-w-4xl mx-auto text-center space-y-12">
         <div className="space-y-4">
           <h2 className="text-4xl font-serif font-bold" data-testid="text-contact-heading">
-            Let's Connect
+            Contact
           </h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            Open to opportunities and collaboration.
+            Insert contact description here.
           </p>
         </div>
 

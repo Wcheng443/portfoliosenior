@@ -15,10 +15,10 @@ export default function HeroSection() {
           William Cheng
         </h1>
         <p className="text-xl md:text-2xl text-muted-foreground font-light" data-testid="text-tagline">
-          Web Development Student · High School Senior
+          Insert tagline here
         </p>
         <p className="text-base md:text-lg text-foreground/80 max-w-2xl mx-auto leading-relaxed">
-          Building the web, one line at a time.
+          Insert description text here.
         </p>
       </div>
 

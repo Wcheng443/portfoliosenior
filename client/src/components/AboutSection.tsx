@@ -28,13 +28,13 @@ export default function AboutSection({ skills }: AboutSectionProps) {
             </h2>
             <div className="space-y-4 text-foreground/80 leading-relaxed">
               <p data-testid="text-about-bio-1">
-                High school senior studying web development.
+                Insert paragraph text here.
               </p>
               <p data-testid="text-about-bio-2">
-                Focused on building clean, functional websites with attention to detail.
+                Insert paragraph text here.
               </p>
               <p data-testid="text-about-bio-3">
-                Always learning, always improving.
+                Insert paragraph text here.
               </p>
             </div>
           </div>

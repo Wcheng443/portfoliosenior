@@ -21,7 +21,7 @@ export default function ProjectsSection({ projects }: ProjectsSectionProps) {
             Projects
           </h2>
           <p className="text-muted-foreground max-w-2xl">
-            Recent work and experiments.
+            Insert section description here.
           </p>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
