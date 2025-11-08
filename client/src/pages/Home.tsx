@@ -53,18 +53,13 @@ export default function Home() {
   ];
 
   const skills = [
-    { name: "HTML5", category: "Frontend" },
-    { name: "CSS3", category: "Frontend" },
+    { name: "HTML", category: "Frontend" },
+    { name: "CSS", category: "Frontend" },
     { name: "JavaScript", category: "Frontend" },
-    { name: "Responsive Design", category: "Frontend" },
-    { name: "Flexbox & Grid", category: "Frontend" },
     { name: "Python", category: "Backend" },
-    { name: "Flask", category: "Backend" },
-    { name: "Data Processing", category: "Backend" },
     { name: "Git", category: "Tools" },
     { name: "GitHub", category: "Tools" },
     { name: "VS Code", category: "Tools" },
-    { name: "Chrome DevTools", category: "Tools" },
   ];
 
   return (

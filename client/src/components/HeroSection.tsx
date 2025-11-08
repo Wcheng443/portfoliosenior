@@ -11,14 +11,14 @@ export default function HeroSection() {
   return (
     <section id="hero" className="min-h-screen flex flex-col items-center justify-center px-6 relative">
       <div className="max-w-4xl mx-auto text-center space-y-6 animate-in fade-in duration-1000">
-        <h1 className="text-5xl md:text-7xl font-bold tracking-tight" data-testid="text-name">
+        <h1 className="text-5xl md:text-7xl font-serif font-bold tracking-tight" data-testid="text-name">
           William Cheng
         </h1>
         <p className="text-xl md:text-2xl text-muted-foreground font-light" data-testid="text-tagline">
           Web Development Student · High School Senior
         </p>
-        <p className="text-base md:text-lg text-foreground/70 max-w-2xl mx-auto leading-relaxed">
-          Building modern web experiences with React, TypeScript, and a passion for clean design.
+        <p className="text-base md:text-lg text-foreground/80 max-w-2xl mx-auto leading-relaxed">
+          Crafting web experiences with HTML, CSS, and Python in pursuit of elegant simplicity.
         </p>
       </div>
 

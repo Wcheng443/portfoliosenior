@@ -23,7 +23,7 @@ export default function AboutSection({ skills }: AboutSectionProps) {
       <div className="max-w-6xl mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
           <div className="space-y-6">
-            <h2 className="text-4xl font-bold" data-testid="text-about-heading">
+            <h2 className="text-4xl font-serif font-bold" data-testid="text-about-heading">
               About Me
             </h2>
             <div className="space-y-4 text-foreground/80 leading-relaxed">
@@ -45,7 +45,7 @@ export default function AboutSection({ skills }: AboutSectionProps) {
           </div>
 
           <div className="space-y-8">
-            <h3 className="text-2xl font-semibold" data-testid="text-skills-heading">
+            <h3 className="text-2xl font-serif font-semibold" data-testid="text-skills-heading">
               Skills & Technologies
             </h3>
             <div className="space-y-6">

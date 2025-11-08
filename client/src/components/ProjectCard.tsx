@@ -29,7 +29,7 @@ export default function ProjectCard({ title, description, image, tags, link, ind
       </div>
       <div className="p-6 space-y-4">
         <div className="space-y-2">
-          <h3 className="text-xl font-semibold" data-testid={`text-project-title-${index}`}>
+          <h3 className="text-xl font-serif font-semibold" data-testid={`text-project-title-${index}`}>
             {title}
           </h3>
           <p className="text-sm text-muted-foreground leading-relaxed" data-testid={`text-project-description-${index}`}>

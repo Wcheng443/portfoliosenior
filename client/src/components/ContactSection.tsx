@@ -34,7 +34,7 @@ export default function ContactSection() {
     <section id="contact" className="py-24 px-6">
       <div className="max-w-4xl mx-auto text-center space-y-12">
         <div className="space-y-4">
-          <h2 className="text-4xl font-bold" data-testid="text-contact-heading">
+          <h2 className="text-4xl font-serif font-bold" data-testid="text-contact-heading">
             Let's Connect
           </h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">

@@ -24,7 +24,7 @@ export default function Navigation() {
       <nav className="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
         <button
           onClick={() => scrollToSection('hero')}
-          className="text-xl font-bold hover-elevate active-elevate-2 rounded-md px-3 py-1.5"
+          className="text-xl font-serif font-bold hover-elevate active-elevate-2 rounded-md px-3 py-1.5"
           data-testid="link-home"
         >
           WC
