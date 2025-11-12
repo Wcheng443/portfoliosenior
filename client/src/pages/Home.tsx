@@ -2,6 +2,8 @@ import Navigation from "@/components/Navigation";
 import HeroSection from "@/components/HeroSection";
 import ProjectsSection from "@/components/ProjectsSection";
 import AboutSection from "@/components/AboutSection";
+import CFUSSection from "@/components/CFUSSection";
+import JuniorPortfolioSection from "@/components/JuniorPortfolioSection";
 import ContactSection from "@/components/ContactSection";
 import Footer from "@/components/Footer";
 
@@ -69,6 +71,8 @@ export default function Home() {
         <HeroSection />
         <ProjectsSection projects={projects} />
         <AboutSection skills={skills} />
+        <CFUSSection />
+        <JuniorPortfolioSection />
         <ContactSection />
       </main>
       <Footer />

@@ -16,6 +16,8 @@ export default function Navigation() {
   const navLinks = [
     { label: "Projects", id: "projects" },
     { label: "About", id: "about" },
+    { label: "CFUS", id: "cfus" },
+    { label: "Junior Portfolio", id: "junior-portfolio" },
     { label: "Contact", id: "contact" },
   ];
 
