@@ -17,6 +17,13 @@ import weatherImg from "@assets/generated_images/Overlapping_circles_gradient_11
 export default function Home() {
   const projects = [
     {
+      title: "Loved Pets",
+      description: "A pet adoption prototype application.",
+      image: chatImg,
+      tags: ["HTML", "CSS", "JavaScript"],
+      link: "https://loved-pets-prototype--ohi42043.replit.app/",
+    },
+    {
       title: "Project Title",
       description: "Insert project description here.",
       image: dashboardImg,
@@ -27,12 +34,6 @@ export default function Home() {
       description: "Insert project description here.",
       image: ecommerceImg,
       tags: ["HTML", "CSS"],
-    },
-    {
-      title: "Project Title",
-      description: "Insert project description here.",
-      image: chatImg,
-      tags: ["HTML", "CSS", "Python"],
     },
     {
       title: "Project Title",
