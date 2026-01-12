@@ -9,26 +9,26 @@ export default function CFUSSection() {
             CFUS
           </h2>
           <p className="text-muted-foreground max-w-2xl">
-            Insert CFUS description here.
+            My involvement with the Computer Science and Future Studies program.
           </p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           <Card className="p-8 space-y-4 animate-fade-in-up" style={{ opacity: 0, animationDelay: '0.2s' }}>
             <h3 className="text-2xl font-serif font-semibold" data-testid="text-cfus-role">
-              Insert role/position here
+              Member
             </h3>
             <p className="text-foreground/80 leading-relaxed" data-testid="text-cfus-description">
-              Insert role description text here.
+              Active participant in CFUS activities, collaborating with peers on technology projects and learning opportunities.
             </p>
           </Card>
 
           <Card className="p-8 space-y-4 animate-fade-in-up" style={{ opacity: 0, animationDelay: '0.4s' }}>
             <h3 className="text-2xl font-serif font-semibold" data-testid="text-cfus-involvement">
-              Insert involvement title here
+              Projects & Activities
             </h3>
             <p className="text-foreground/80 leading-relaxed" data-testid="text-cfus-involvement-description">
-              Insert involvement description text here.
+              Contributing to group projects and participating in workshops focused on computer science and emerging technologies.
             </p>
           </Card>
         </div>

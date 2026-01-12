@@ -10,7 +10,7 @@ export default function JuniorPortfolioSection() {
             Junior Portfolio
           </h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            Insert junior portfolio description here.
+            Take a look at the work I created during my junior year, showcasing my growth and earlier projects.
           </p>
         </div>
 

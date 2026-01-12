@@ -23,13 +23,13 @@ export default function HeroSection() {
           style={{ animationDelay: '0.4s', opacity: 0 }}
           data-testid="text-tagline"
         >
-          Insert tagline here
+          High School Senior · Aspiring Developer
         </p>
         <p 
           className="text-base md:text-lg text-foreground/80 max-w-2xl mx-auto leading-relaxed animate-fade-in-up"
           style={{ animationDelay: '0.6s', opacity: 0 }}
         >
-          Insert description text here.
+          Building clean, functional websites one line of code at a time.
         </p>
       </div>
 

@@ -35,10 +35,10 @@ export default function ContactSection() {
       <div className="max-w-4xl mx-auto text-center space-y-12">
         <div className="space-y-4 animate-fade-in-up" style={{ opacity: 0 }}>
           <h2 className="text-4xl font-serif font-bold" data-testid="text-contact-heading">
-            Contact
+            Let's Connect
           </h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            Insert contact description here.
+            Feel free to reach out if you'd like to collaborate or just say hello.
           </p>
         </div>
 
