@@ -22,7 +22,7 @@ export default function JuniorPortfolioSection() {
             data-testid="button-view-junior-portfolio"
             asChild
           >
-            <a href="#" target="_blank" rel="noopener noreferrer">
+            <a href="https://profoliocheng.replit.app/" target="_blank" rel="noopener noreferrer">
               View Junior Portfolio
               <ExternalLink className="h-4 w-4" />
             </a>
