@@ -19,7 +19,7 @@ export default function AboutSection({ skills }: AboutSectionProps) {
   }, {} as Record<string, string[]>);
 
   return (
-    <section id="about" className="py-24 px-6 bg-card/30">
+    <section id="about" className="py-24 px-6 bg-gradient-to-br from-secondary/20 via-transparent to-primary/10">
       <div className="max-w-6xl mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
           <div className="space-y-6 animate-slide-in-left" style={{ opacity: 0 }}>

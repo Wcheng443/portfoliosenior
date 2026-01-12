@@ -12,7 +12,7 @@ export default function HeroSection() {
     <section id="hero" className="min-h-screen flex flex-col items-center justify-center px-6 relative">
       <div className="max-w-4xl mx-auto text-center space-y-6">
         <h1 
-          className="text-5xl md:text-7xl font-serif font-bold tracking-tight animate-fade-in-up" 
+          className="text-5xl md:text-7xl font-serif font-bold tracking-tight animate-fade-in-up bg-gradient-to-r from-foreground via-accent to-primary bg-clip-text text-transparent" 
           style={{ animationDelay: '0.2s', opacity: 0 }}
           data-testid="text-name"
         >

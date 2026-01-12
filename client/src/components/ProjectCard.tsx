@@ -14,7 +14,7 @@ interface ProjectCardProps {
 export default function ProjectCard({ title, description, image, tags, link, index }: ProjectCardProps) {
   return (
     <Card 
-      className="overflow-hidden hover-elevate active-elevate-2 transition-all duration-300 group animate-fade-in-up hover:scale-[1.02]"
+      className="overflow-hidden hover-elevate active-elevate-2 transition-all duration-300 group animate-fade-in-up hover:scale-[1.02] hover:border-accent/50"
       style={{ 
         animationDelay: `${index * 150}ms`,
         opacity: 0

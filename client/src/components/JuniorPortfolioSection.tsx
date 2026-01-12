@@ -3,7 +3,7 @@ import { ExternalLink } from "lucide-react";
 
 export default function JuniorPortfolioSection() {
   return (
-    <section id="junior-portfolio" className="py-24 px-6 bg-card/30">
+    <section id="junior-portfolio" className="py-24 px-6 bg-gradient-to-t from-accent/10 via-transparent to-transparent">
       <div className="max-w-4xl mx-auto text-center space-y-8">
         <div className="space-y-4 animate-fade-in-up" style={{ opacity: 0 }}>
           <h2 className="text-4xl font-serif font-bold" data-testid="text-junior-portfolio-heading">
