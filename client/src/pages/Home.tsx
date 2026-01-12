@@ -13,13 +13,14 @@ import chatImg from "@assets/generated_images/Floating_geometric_shapes_6075ef88
 import taskImg from "@assets/generated_images/Abstract_wave_pattern_2db8274c.png";
 import devToolImg from "@assets/generated_images/Grid_with_glowing_nodes_e22b4efd.png";
 import weatherImg from "@assets/generated_images/Overlapping_circles_gradient_11a76527.png";
+import lovedPetsImg from "@assets/generated_images/pet_adoption_project_image.png";
 
 export default function Home() {
   const projects = [
     {
       title: "Loved Pets",
       description: "A pet adoption prototype application.",
-      image: chatImg,
+      image: lovedPetsImg,
       tags: ["HTML", "CSS", "JavaScript"],
       link: "https://loved-pets-prototype--ohi42043.replit.app/",
     },
